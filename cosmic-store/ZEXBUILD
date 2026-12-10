@@ -1,7 +1,7 @@
 maintainer="Ali Zain <alizain@zainiumdynamics.tech>"
 pkgname=cosmic-store
 pkgver=1.2.0
-pkgrel=0
+pkgrel=1
 # Zainium's own maintained fork (github.com/Zainium-Dynamics/cosmic-store),
 # not a patch-on-pop-os-tarball package like the rest of this repo -- it's
 # a real fork with its own commit history, based on pop-os cosmic-store
@@ -13,7 +13,7 @@ pkgrel=0
 # no Flatpak/PackageKit/rpm-ostree, packages install into zexlib. Future
 # re-syncs to a newer pop-os epoch happen as a merge inside that repo,
 # not as hand-rolled patches here.
-source="https://github.com/Zainium-Dynamics/cosmic-store/archive/4c796ec50f03f34cefca612e00551b706e8f197c.tar.gz"
+source="https://github.com/Zainium-Dynamics/cosmic-store/archive/d1a572dc47dc7d185f49ac69225e42a95240940d.tar.gz"
 
 sha256sums=""
 
@@ -21,7 +21,7 @@ makedepends="cargo just wayland-dev libxkbcommon-dev"
 
 build() {
     # GitHub commit-archive extracted-dir name is $pkgname-<full-sha>.
-    cd cosmic-store-4c796ec50f03f34cefca612e00551b706e8f197c
+    cd cosmic-store-d1a572dc47dc7d185f49ac69225e42a95240940d
 
     cargo build --release --target x86_64-unknown-linux-musl
 }
